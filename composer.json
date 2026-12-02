@@ -1,7 +1,7 @@
 {
     "name": "se7enxweb/ezgpg",
     "description": "eZ Publish Legacy extension eZ GPG is an extension which provides simple, transparent, secure (openpgp compatible) encryption and decryption functionality to eZ Publish using the GNU Privacy Guard, GPG",
-    "type": "ezpublish-legacy-extension",
+    "type": "exponential-extension",
     "keywords": [ "eZ Publish", "eZ Publish Legacy", "eZ Publish Platform", "encryption", "gpg", "extension", "php", "classes", "script", "security" ],
     "homepage": "https://github.com/se7enxweb/ezgpg",
     "license": "GPL-2.0-or-later",
@@ -16,9 +16,10 @@
     "minimum-stability": "dev",
     "require": {
         "php": ">=5.0.0",
-        "se7enxweb/ezpublish-legacy-installer": "*"
+        "se7enxweb/exponential-legacy-installer": "^2.2.6"
     },
     "extra": {
+        "exponential-extension-name": "ezgpg",
         "ezpublish-legacy-extension-name": "ezgpg"
     }
 }
