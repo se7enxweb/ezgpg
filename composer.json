@@ -19,6 +19,7 @@
         "se7enxweb/exponential-legacy-installer": "^2.2.6"
     },
     "extra": {
+        "exponential": { "status": "approved" },
         "exponential-extension-name": "ezgpg",
         "ezpublish-legacy-extension-name": "ezgpg"
     }
